@@ -26,7 +26,7 @@ R$39,90"*) e observe os agentes pensarem, pesquisarem o mercado, debaterem entre
 artefatos reais — ADRs, backlogs, planos de teste, análises de mercado — em arquivos Markdown
 versionáveis, não apenas em logs efêmeros.
 
-Projeto com **código disponível e licenciamento duplo** (AGPL-3.0 + licença comercial — não é totalmente open source), construído do zero seguindo **Clean Architecture**, princípios **SOLID**,
+Projeto **open source sob AGPL-3.0, com licença comercial opcional**, construído do zero seguindo **Clean Architecture**, princípios **SOLID**,
 **Clean Code**, **DRY**, **YAGNI**, injeção de dependência, testes automatizados e documentação
 arquitetural rigorosa (ADRs, RFCs, Design Docs).
 
@@ -105,12 +105,12 @@ de IA que **você supervisiona** (contratações, demissões e decisões passam 
 
 ## 💙 Antes de clonar ou fazer fork — ajude a manter este projeto vivo
 
-Este repositório tem o **código disponível** (gratuito sob a AGPL-3.0 para os usos permitidos; uso comercial sem abrir o código exige licença paga), mas é mantido no tempo livre do autor. **Qualquer
+Este repositório é **open source** (gratuito sob a AGPL-3.0; uso comercial sem abrir o código exige licença paga), mas é mantido no tempo livre do autor. **Qualquer
 valor de doação é bem-vindo**.
 
 **Quero ser transparente:** cuido da saúde da minha filha, que tem várias alergias, e acabei me
-**endividando** por causa desses custos. Preciso de ajuda de verdade, mesmo sendo um projeto de código
-código disponível. Prefiro dizer isso abertamente a usar minha filha como gatilho emocional: o projeto vale
+**endividando** por causa desses custos. Preciso de ajuda de verdade, mesmo sendo um projeto
+open source. Prefiro dizer isso abertamente a usar minha filha como gatilho emocional: o projeto vale
 por si só, a doação é totalmente voluntária e nada aqui depende dela. As doações ajudam a quitar
 essas dívidas e a manter tempo e energia para continuar desenvolvendo o AgentOffice.
 
@@ -455,29 +455,29 @@ node_work_loop -.->|"requests reasoning"| node_llm
 node_work_loop -.->|"publishes collaboration"| node_message_bus
 node_gateway -.->|"relays realtime messages"| node_message_bus
 
-click node_app "https://github.com/cristianbernardes/agent-office-microservice/blob/master/frontend/src/App.svelte"
-click node_api_client "https://github.com/cristianbernardes/agent-office-microservice/blob/master/frontend/src/lib/api.ts"
-click node_office_views "https://github.com/cristianbernardes/agent-office-microservice/blob/master/frontend/src/components/OfficeMap.svelte"
-click node_kanban "https://github.com/cristianbernardes/agent-office-microservice/blob/master/frontend/src/components/KanbanBoard.svelte"
-click node_i18n "https://github.com/cristianbernardes/agent-office-microservice/blob/master/frontend/src/lib/i18n.svelte.ts"
-click node_backend "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/presentation/main.py"
-click node_agents_api "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/presentation/api/agents_router.py"
-click node_tasks_api "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/presentation/api/tasks_router.py"
-click node_research_api "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/presentation/api/research_router.py"
-click node_dispatch "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/application/agents/dispatch_goal_use_case.py"
-click node_work_loop "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/application/autonomy/work_loop_use_case.py"
-click node_dialogue "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/application/autonomy/client_dialogue_use_case.py"
-click node_staffing "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/application/agents/fire_agent_use_case.py"
-click node_research "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/application/research/research_use_case.py"
-click node_artifacts "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/application/artifacts/write_artifact_use_case.py"
-click node_agent "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/domain/entities/agent.py"
-click node_task_routing "https://github.com/cristianbernardes/agent-office-microservice/blob/master/backend/src/domain/services/task_routing.py"
-click node_agent_repo "https://github.com/cristianbernardes/agent-office-microservice/tree/master/backend/src/infrastructure/persistence"
-click node_task_repo "https://github.com/cristianbernardes/agent-office-microservice/tree/master/backend/src/infrastructure/persistence"
-click node_llm "https://github.com/cristianbernardes/agent-office-microservice/tree/master/backend/src/infrastructure/llm"
-click node_message_bus "https://github.com/cristianbernardes/agent-office-microservice/tree/master/backend/src/infrastructure/messaging"
-click node_workspace "https://github.com/cristianbernardes/agent-office-microservice/tree/master/backend/src/infrastructure/filesystem"
-click node_gateway "https://github.com/cristianbernardes/agent-office-microservice/blob/master/gateway/internal/relay/relay.go"
+click node_app "https://github.com/cristianbernardes/agent-office-microservice/blob/main/frontend/src/App.svelte"
+click node_api_client "https://github.com/cristianbernardes/agent-office-microservice/blob/main/frontend/src/lib/api.ts"
+click node_office_views "https://github.com/cristianbernardes/agent-office-microservice/blob/main/frontend/src/components/OfficeMap.svelte"
+click node_kanban "https://github.com/cristianbernardes/agent-office-microservice/blob/main/frontend/src/components/KanbanBoard.svelte"
+click node_i18n "https://github.com/cristianbernardes/agent-office-microservice/blob/main/frontend/src/lib/i18n.svelte.ts"
+click node_backend "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/presentation/main.py"
+click node_agents_api "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/presentation/api/agents_router.py"
+click node_tasks_api "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/presentation/api/tasks_router.py"
+click node_research_api "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/presentation/api/research_router.py"
+click node_dispatch "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/application/agents/dispatch_goal_use_case.py"
+click node_work_loop "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/application/autonomy/work_loop_use_case.py"
+click node_dialogue "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/application/autonomy/client_dialogue_use_case.py"
+click node_staffing "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/application/agents/fire_agent_use_case.py"
+click node_research "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/application/research/research_use_case.py"
+click node_artifacts "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/application/artifacts/write_artifact_use_case.py"
+click node_agent "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/domain/entities/agent.py"
+click node_task_routing "https://github.com/cristianbernardes/agent-office-microservice/blob/main/backend/src/domain/services/task_routing.py"
+click node_agent_repo "https://github.com/cristianbernardes/agent-office-microservice/tree/main/backend/src/infrastructure/persistence"
+click node_task_repo "https://github.com/cristianbernardes/agent-office-microservice/tree/main/backend/src/infrastructure/persistence"
+click node_llm "https://github.com/cristianbernardes/agent-office-microservice/tree/main/backend/src/infrastructure/llm"
+click node_message_bus "https://github.com/cristianbernardes/agent-office-microservice/tree/main/backend/src/infrastructure/messaging"
+click node_workspace "https://github.com/cristianbernardes/agent-office-microservice/tree/main/backend/src/infrastructure/filesystem"
+click node_gateway "https://github.com/cristianbernardes/agent-office-microservice/blob/main/gateway/internal/relay/relay.go"
 
 classDef toneNeutral fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#0f172a
 classDef toneBlue fill:#dbeafe,stroke:#2563eb,stroke-width:1.5px,color:#172554
@@ -539,7 +539,7 @@ interface de domínio, permitindo troca de implementação sem alterar regra de 
 │  └── PONTE entre MQTT e o Backend Python:   │
 │      roteia MQTT ⇄ Kafka, com idempotência  │
 │      (Redis) e ordenação por agente         │
-│  (sem autenticação — código disponível,      │
+│  (sem autenticação — open source,            │
 │   mantido por doações, sem dados sensíveis)  │
 └───────────────────┬─────────────────────────┘
                     │
@@ -761,8 +761,8 @@ A stack Docker (Postgres, Kafka, Redis, Mosquitto, Prometheus, Grafana etc.) con
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/CristianBernardes/agent-office-edicao-brasileira.git
-cd agent-office-edicao-brasileira/agent-office-microservice
+git clone https://github.com/CristianBernardes/agent-office-microservice.git
+cd agent-office-microservice
 
 # 2. Configure o backend
 cp .env.example .env
@@ -839,7 +839,7 @@ Mais detalhes sobre a estrutura do backend em [`backend/README.md`](backend/READ
 
 ## Contribuindo
 
-Este projeto tem código disponível (licenciamento duplo) e aceita contribuições. Antes de abrir um PR, leia
+Este projeto é open source (licenciamento duplo) e aceita contribuições. Antes de abrir um PR, leia
 [`docs/SCRATCHPAD.md`](docs/SCRATCHPAD.md) — ele define os padrões de qualidade obrigatórios
 (SOLID, Clean Code, testes, ADRs) que toda contribuição deve seguir, além do histórico detalhado de
 decisões e do estado atual de implementação de cada fase do projeto.
@@ -854,4 +854,4 @@ deste README, ou na [versão em inglês](./README.en.md).
 
 ## 📄 Licença
 
-Projeto **não totalmente open source**: licenciamento duplo. Código disponível sob a [AGPL-3.0](./LICENSE) ([resumo em português](./LICENSE.pt-BR.md)), com **licença comercial paga** para quem não puder cumprir a AGPL (por exemplo, oferecer uma versão modificada como serviço sem abrir o código): cristian.aob@gmail.com. Modelo de contrato: [COMMERCIAL-LICENSE.pt-BR.md](./COMMERCIAL-LICENSE.pt-BR.md) ([inglês](./COMMERCIAL-LICENSE.md)). As doações são **voluntárias** e nunca obrigatórias.
+Projeto **open source** com licenciamento duplo: código sob a [AGPL-3.0](./LICENSE) ([resumo em português](./LICENSE.pt-BR.md)), com **licença comercial opcional (paga)** para quem não puder cumprir a AGPL (por exemplo, oferecer uma versão modificada como serviço sem abrir o código): cristian.aob@gmail.com. Modelo de contrato: [COMMERCIAL-LICENSE.pt-BR.md](./COMMERCIAL-LICENSE.pt-BR.md) ([inglês](./COMMERCIAL-LICENSE.md)). As doações são **voluntárias** e nunca obrigatórias.
