@@ -1,4 +1,4 @@
-[Versão em português](https://github.com/CristianBernardes/agent-office-microservice/blob/master/.github/SECURITY.md)
+[Versão em português](https://github.com/CristianBernardes/agent-office-microservice/blob/main/.github/SECURITY.md)
 
 # Security Policy
 
@@ -14,4 +14,4 @@ You will receive a reply within 7 days.
 
 ## Supported versions
 
-Only the `master` branch receives security fixes.
+Only the `main` branch receives security fixes.

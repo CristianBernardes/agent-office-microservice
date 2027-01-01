@@ -1,4 +1,4 @@
-[English version](https://github.com/CristianBernardes/agent-office-microservice/blob/master/.github/CONTRIBUTING.en.md)
+[English version](https://github.com/CristianBernardes/agent-office-microservice/blob/main/.github/CONTRIBUTING.en.md)
 
 # Como contribuir
 
@@ -8,7 +8,7 @@
 2. Faça um fork e crie uma branch a partir de `develop`.
 3. Faça suas alterações com commits pequenos e objetivos.
 4. Rode os testes do backend (`pytest`) e do frontend antes de abrir o PR.
-5. Abra o Pull Request para a branch `develop`, nunca direto para `master`.
+5. Abra o Pull Request para a branch `develop`, nunca direto para `main`.
 
 ## Commits
 
